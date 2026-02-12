@@ -1,0 +1,19 @@
+{
+  "name": "memeGenerator",
+  "description": "https://scrimba.com/learn-react-c0e/~06iy/s059qtf1g3/head",
+  "scripts": {
+    "start": "vite",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "19.0.0-rc-b57d2823-20240822",
+    "react-dom": "19.0.0-rc-b57d2823-20240822",
+    "react-icons": "^5.5.0",
+    "vite": "latest"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "*"
+  }
+}
